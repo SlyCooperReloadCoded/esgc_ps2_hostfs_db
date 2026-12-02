@@ -1,0 +1,7 @@
+[HostFS]
+patch=1,EE,203108F8,extended,00000000
+patch=1,EE,20310900,extended,74736F68
+patch=1,EE,20310904,extended,00003A30
+
+[System Recognized as Devkit]
+patch=1,EE,2031094C,extended,00000001
