@@ -2,15 +2,3 @@
 patch=1,EE,203108F8,extended,00000000
 patch=1,EE,20310900,extended,74736F68
 patch=1,EE,20310904,extended,00003A30
-
-[System Recognized as Devkit]
-patch=1,EE,2031094C,extended,00000001
-
-[Freecam]
-patch=1,EE,E0060000,extended,102D755A
-patch=1,EE,E0020200,extended,00310808
-patch=1,EE,602D755C,extended,00000004
-patch=1,EE,00020001,extended,000000C4
-patch=1,EE,E0020400,extended,00310808
-patch=1,EE,602D755C,extended,00000001
-patch=1,EE,00020001,extended,000000C4
