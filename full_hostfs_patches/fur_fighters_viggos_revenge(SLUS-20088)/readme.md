@@ -5,3 +5,5 @@ This xdelta patch fully separates the game from its disc image, solving its LBA-
 <img width="1484" height="384" alt="1" src="https://github.com/user-attachments/assets/3b21163b-a2f0-4c0b-aa03-ff676df133b1" />
 
 <img width="1407" height="380" alt="2" src="https://github.com/user-attachments/assets/471500a3-9423-44ee-9425-d627ad901de7" />
+
+Credit goes to modeco80 for this patch.
