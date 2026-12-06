@@ -54,7 +54,7 @@ Additionally, you can still give games patched with Full Host Filesystem patches
 
 **Q:** Can every game get a Host Filesystem patch like the ones in this repository?
 
-**A:** No. Lots of games are hardcoded to look for files from a disc location specifically. If you had the source code or a completed decompilation of one of these games, you COULD in theory write custom code to create such a patch, however at that point it would be more wise to port that game to other, more powerful systems that weren't limited in this way.
+**A:** No. Lots of games are hardcoded to look for files from a disc location specifically. If you had the source code or a completed human-made decompilation of one of these games, you COULD in theory write custom code to create such a patch, however at that point it would be more wise to port that game to other, more powerful systems that weren't limited in this way.
 
 **Q:** What are some advantages to running games through the Host Filesystem?
 
