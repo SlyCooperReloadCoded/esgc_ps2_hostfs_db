@@ -16,7 +16,7 @@ A surprising amount of games actually have leftover host0 paths in their executa
 
 ## Installation
 
-Unless otherwise specified, these patches come in the form of either [LunarIPS](https://www.romhacking.net/utilities/240/) patches, [xdelta](https://github.com/marco-calautti/DeltaPatcher) patches, or PCSX2 PNACH cheats. This allows only the changed parts of data to be shared, solving the issue of needing to distribute entire executables, which also counts as software piracy.
+These patches come in the form of either [LunarIPS](https://www.romhacking.net/utilities/240/) patches, [xdelta](https://github.com/marco-calautti/DeltaPatcher) patches, or PCSX2 PNACH cheats. This allows only the changed parts of data to be shared, solving the issue of needing to distribute entire executables, which also counts as software piracy.
 
 Partial Host Filesystem patches need the disc image accessible for one reason or another, while Full Host Filesystem patches completely separate all the disc image's contents, letting you run the entire game from a disconnected folder and delete the included "system.cnf" file without consequence. Keep this in mind going forward.
 
