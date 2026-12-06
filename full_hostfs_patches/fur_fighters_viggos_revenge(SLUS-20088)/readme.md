@@ -1,4 +1,4 @@
-# Fur Fighters: Viggo's Revenge (SLUS-20088
+# Fur Fighters: Viggo's Revenge (SLUS-20088)
 
 This xdelta patch fully separates the game from its disc image, solving its LBA-sensitivity and allows full modifications to its filesystem. Once the Host Filesystem setup has been prepared and the executable has been patched, you'll need to do a bit more setup. First, create a folder named "ps2image" and move the "disk0" folder, the "disk1" folder, the "disk2" folder, and the "LEGAL.RAW" file into this new folder. Finally, you'll need to copy the "IOP" folder into the new "ps2image" folder so it's both next to the executable and inside the new folder. Your finished setup should look like this:
 
