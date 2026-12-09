@@ -64,8 +64,8 @@ Additionally, you can still give games patched with Full Host Filesystem patches
 
 **A:** When PlayStation 2 games access files via the disc image, it doesn't care whether files or folders are uppercase or lowercase, so it finds the files unless the game has a special hardcoded way of looking for files, which is very rare. However, this falls apart when the game files are set to read from a folder, as due to the intended lack of case-sensitivity, there was no requirement for the developers of any given game to be consistent when it came to file naming. In most cases this is fine, but in the case of mixed lower/upper-case file paths, Linux will cause issues. When searching for "SETTINGS.TXT" in Windows, any file matching that string, whether it is lower, upper, or mixed case is valid. In Linux, each and every file name is searched for via the exact bytes, where the difference in letter casing is a different byte, and therefore not the file being searched.
 Some examples:
-Linux:   "SETTINGS.TXT" =/= "Settings.txt" =/= "settings.txt", etc.
-Windows: "SETTINGS.TXT" == "settings.txt","SETTINGS.TXT","Settings.TXT","Settings.txt" etc.
+ - Linux:   "SETTINGS.TXT" =/= "Settings.txt" =/= "settings.txt", etc.
+ - Windows: "SETTINGS.TXT" == "settings.txt","SETTINGS.TXT","Settings.TXT","Settings.txt" etc.
 
 For compatibility reasons, Windows is recommended. Linux users can choose to rename every file to match the expected byte-string, or run scripts to normalise the expected file paths of the game, and the files to be loaded.
 
