@@ -71,4 +71,4 @@ For compatibility reasons, Windows is recommended. Linux users can choose to eit
 
 **Q:** Did AI create any of these patches?
 
-**A:** No, of course not, and any such contributions will be rejected. Still, I advise you to read the AI policy, as it may answer questions you might have.
+**A:** No, of course not, and any such contributions will be rejected. Still, I advise you to read the [AI policy](https://github.com/SlyCooperReloadCoded/esgc_ps2_hostfs_db/blob/main/AI_POLICY.md), as it may answer questions you might have.
