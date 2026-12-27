@@ -67,7 +67,7 @@ Some examples:
  - Linux:   "SETTINGS.TXT" =/= "Settings.txt" =/= "settings.txt", etc.
  - Windows: "SETTINGS.TXT" == "settings.txt","SETTINGS.TXT","Settings.TXT","Settings.txt" etc.
 
-For compatibility reasons, Windows is recommended. Linux users can choose to rename every file to match the expected byte-string, or run scripts to normalise the expected file paths of the game, and the files to be loaded.
+For compatibility reasons, Windows is recommended. Linux users can choose to either rename every file to match the expected byte-string, run scripts to normalise the expected file paths of the game and the files to be loaded, enable ext4 native casefolding on affected directories, or use a FUSE ciopfs pseudo-filesytstem.
 
 **Q:** Did AI create any of these patches? Can AI create these patches? Will AI be able to create these patches?
 
